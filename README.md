@@ -1,0 +1,2 @@
+# CMake CPP Clang Template
+
