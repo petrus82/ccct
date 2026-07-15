@@ -1,11 +1,5 @@
-module;
-
-#include <print>
-#include <ranges>
-#include <string>
-#include <vector>
-
 export module my_module;
+import std;
 
 export void my_function ()
 {
