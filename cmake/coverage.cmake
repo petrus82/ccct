@@ -33,6 +33,7 @@ add_custom_command(
 add_custom_command(
     OUTPUT ${COVERAGE_OUT}
     DEPENDS ${COVERAGE_DATA_FILE}
+    COMMENT "Generating json data"
     COMMAND "${LLVM_COV_EXECUTABLE}" export 
         --format=lcov 
         --object=$<TARGET_FILE:Tests> 

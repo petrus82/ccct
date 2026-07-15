@@ -114,7 +114,7 @@ target_link_libraries(Tests PUBLIC
 include(CTest)
 enable_testing()
 
-# Enable test coverage data
+# Add test coverage flags for Clang
 if(CMAKE_CXX_COMPILER_ID MATCHES "Clang")
   message("Enabling test coverage flags for Clang")
   target_compile_options(Tests PRIVATE -fprofile-instr-generate -fcoverage-mapping)
@@ -129,6 +129,7 @@ add_test(
   COMMAND Tests
   DEPENDS coverage_target
 )
+
 # Get test coverage data
 include(coverage)
 
