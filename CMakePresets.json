@@ -9,6 +9,10 @@
         {
             "name": "Clang Debug Build",
             "generator": "Ninja",
+            "warnings": {
+                "experimental": false
+            },
+            "binaryDir": "${sourceDir}/build",
             "cacheVariables": {
                 "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/cmake/clang-toolchain.cmake",
                 "CMAKE_BUILD_TYPE": "Debug"
@@ -17,6 +21,10 @@
         {
             "name": "GCC Debug Build",
             "generator": "Ninja",
+            "warnings": {
+                "experimental": false
+            },
+            "binaryDir": "${sourceDir}/build",
             "cacheVariables": {
                 "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/cmake/gnu-toolchain.cmake",
                 "CMAKE_BUILD_TYPE": "Debug"
